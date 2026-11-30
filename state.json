@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-29T15:14:58+01:00",
+  "checkedAt": "2026-11-30T17:54:28+01:00",
   "sources": [
     {
       "id": "proloco",
       "owner": "ProMontevecchia",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
       "issues": [
         "Cena sociale di Natale ProMontevecchia: Luogo non dichiarato nella fonte",
@@ -15,78 +15,79 @@
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
         "Festa di Natale di Montevecchia: Luogo non dichiarato nella fonte",
-        "Plasticfree: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Black Vibes: Neo-Soul & R&B con i Nukinda: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Music on the Road: Luogo non dichiarato nella fonte"
       ],
-      "sha256": "5450f0022e99bb60a96006333cb70df818a19b3c385a53f54504d2c690047459",
+      "sha256": "c9f7a5a5dc4f414aa06c1bd6c8d3388912a53a0a4cb40afbd73a768969d076c0",
       "eventCount": 18
     },
     {
       "id": "parco",
       "owner": "Parco di Montevecchia e della Valle del Curone",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a8ff3595d06e938f8a531b65b90f11151db665537f111963bc2ce11c132b1a15",
       "documentSha256": "4d831adbf075af3b59cc45820780a2f959e8af3d07d5df878bbac0af09eb309e",
-      "eventCount": 1
+      "eventCount": 0
     },
     {
       "id": "comune",
       "owner": "Comune di Montevecchia",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
-      "issues": [],
-      "sha256": "7bf6e78d1d77eca6fc95f13a003e11c378bb03fd4270dc31b2ef7fa0fbb8679b",
-      "eventCount": 5
+      "issues": [
+        "Natale in blu.. e altri colori: Luogo non dichiarato nella fonte"
+      ],
+      "sha256": "a22e7a1ba43a6fadf47028b4f10f1d53846965a38978f86d1836fd43f1deebe1",
+      "eventCount": 7
     },
     {
       "id": "merate",
       "owner": "Comune di Merate",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "72e095a06965a979c44ac2f85f6803733d46a05745c1e8821d170486860970bd",
-      "eventCount": 19
+      "sha256": "d113f9441d3ee38b39c40cc9874a8ff517dcb78e60925777be57058a98559c47",
+      "eventCount": 22
     },
     {
       "id": "missaglia",
       "owner": "Comune di Missaglia",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "04e9c01b5f91fe7801447fdace84ce8edc70e218695b4ea5b4f7a25da14fee13",
-      "eventCount": 2
+      "sha256": "c8d1bdc826f25671b5eacac4b332e8e01700fe5e0a63799cc1c939518cca9424",
+      "eventCount": 1
     },
     {
       "id": "villa-greppi",
       "owner": "Consorzio Brianteo Villa Greppi",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "369fc8be543f46e3f0de71c24f8ddb3919be7c803b3e13516411505cc5c54844",
-      "eventCount": 9
+      "sha256": "a2cc71fe0fa7d76f9281a78eee2e996b0bbd5b0ab82546d2e0111641e194cdde",
+      "eventCount": 8
     },
     {
       "id": "imbersago",
       "owner": "Pro Loco Imbersago",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "40e164c2bd732a8103db807d170ee57601c4b38bac63419bb9e5ef38eb163e93",
+      "sha256": "8729d6714f9bf9d3caba86e5b961c171eb1757a85564fc788730cecfa40915e9",
       "eventCount": 4
     },
     {
       "id": "casatenovo",
       "owner": "Auditorium di Casatenovo",
-      "checkedAt": "2026-11-29T15:14:58+01:00",
+      "checkedAt": "2026-11-30T17:54:28+01:00",
       "ok": true,
       "issues": [],
       "sha256": "db54a4535b4403d176ff30f0192ab234dd8292b30b0c1083b0adb630a860ece5",
       "eventCount": 6
     }
   ],
-  "lastPublishedFingerprint": "074da2906ea12d35bbdb98b32b7dca2eddc2d70ac73aab9fbe7170e2887b8991",
-  "alertFingerprint": "87855cffcfc2e1a6d79310ca810be417ae5f71a476587a005a706bbf155da642"
+  "lastPublishedFingerprint": "6365cb2ef181418ed24ce215689f596d9588028feb54cb4ef34c08885a572742",
+  "alertFingerprint": "c8615219f0a6584e6bfa9a9ec10b0eafff1675ef98271318bf0c858d6b6704fa"
 }
