@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-09T19:57:13+01:00",
+  "checkedAt": "2026-12-10T21:53:08+01:00",
   "sources": [
     {
       "id": "proloco",
       "owner": "ProMontevecchia",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
       "issues": [
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
@@ -17,13 +17,13 @@
         "Valcurone in musica 2ª Edizione: Black Vibes: Neo-Soul & R&B con i Nukinda: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Music on the Road: Luogo non dichiarato nella fonte"
       ],
-      "sha256": "ce86699122bcbcfd5823ce9939c49dc97b1fecf904224f52a53ab7f28987410f",
-      "eventCount": 17
+      "sha256": "42b1bb6f576c988a28cadb998f4d807f4e7a24e2091e04cfa293354f335a3661",
+      "eventCount": 16
     },
     {
       "id": "parco",
       "owner": "Parco di Montevecchia e della Valle del Curone",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a8ff3595d06e938f8a531b65b90f11151db665537f111963bc2ce11c132b1a15",
@@ -33,27 +33,29 @@
     {
       "id": "comune",
       "owner": "Comune di Montevecchia",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
       "issues": [
         "Natale in blu.. e altri colori: Luogo non dichiarato nella fonte"
       ],
       "sha256": "a22e7a1ba43a6fadf47028b4f10f1d53846965a38978f86d1836fd43f1deebe1",
-      "eventCount": 6
+      "eventCount": 5
     },
     {
       "id": "merate",
       "owner": "Comune di Merate",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
-      "issues": [],
-      "sha256": "f9c9a568e79dbd7032cd807d2cae3f418e0ca7685b55ceca3425e206f070a396",
-      "eventCount": 19
+      "issues": [
+        "Il calendario comunale ha ulteriori pagine"
+      ],
+      "sha256": "62adbf8edf23f0d1d9be6573248e7ba903af9b02ff3a2c5e86d2b610dcb89f9d",
+      "eventCount": 20
     },
     {
       "id": "missaglia",
       "owner": "Comune di Missaglia",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
       "issues": [],
       "sha256": "c8d1bdc826f25671b5eacac4b332e8e01700fe5e0a63799cc1c939518cca9424",
@@ -62,31 +64,31 @@
     {
       "id": "villa-greppi",
       "owner": "Consorzio Brianteo Villa Greppi",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "c97d8cb34e1a86f0a1bb77349c523cb9e43f8ff541e8de22b2ef91829f37561c",
+      "sha256": "4ddde82da7d44d045e819f9ea12a1a9e5a7ebfdfe8b5aee782a546eaa0f0e33c",
       "eventCount": 9
     },
     {
       "id": "imbersago",
       "owner": "Pro Loco Imbersago",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "1e8294a7cb80ea343d9b96d2cfdde36dd85f258238e0c299edfe7d8605fa60c0",
+      "sha256": "ff770683878dedfb9301f29c37644a4e829c64b956298574a38e82f81467c7fc",
       "eventCount": 4
     },
     {
       "id": "casatenovo",
       "owner": "Auditorium di Casatenovo",
-      "checkedAt": "2026-12-09T19:57:13+01:00",
+      "checkedAt": "2026-12-10T21:53:08+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "8c74687ac7c9d2a72af5a3e34f4a34787723ff80df4df4febfa74bd95b85070f",
+      "sha256": "59e9634090aaeee33f10f56166dbf52fa21c44d3655662d173310fbf1889807c",
       "eventCount": 6
     }
   ],
-  "lastPublishedFingerprint": "0705349a2494b32cc0e4b9b95eb5d2681feef3c45a7f224231613aeeff806f29",
-  "alertFingerprint": "b3213aa025718840dab86e748569db7236e0ef584f521bab6a00efa57ba97dee"
+  "lastPublishedFingerprint": "039d80e63b1021c7dcc2b23401c90b2738723db8c722e820b64111217f4b029a",
+  "alertFingerprint": "e9ca0900c2039919b20f58bdd8533ae625bed638ec602a335b72602b4a709446"
 }
