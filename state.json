@@ -1,12 +1,13 @@
 {
-  "checkedAt": "2026-12-12T21:43:47+01:00",
+  "checkedAt": "2026-12-13T20:55:23+01:00",
   "sources": [
     {
       "id": "proloco",
       "owner": "ProMontevecchia",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
       "issues": [
+        "ENGLISH BOOK: Luogo non dichiarato nella fonte",
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
@@ -16,13 +17,13 @@
         "Valcurone in musica 2ª Edizione: Black Vibes: Neo-Soul & R&B con i Nukinda: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Music on the Road: Luogo non dichiarato nella fonte"
       ],
-      "sha256": "547aeeab38756af6826bd2d01341b4336c1e75802450458884b9ccd6d647d9ca",
-      "eventCount": 15
+      "sha256": "1eb8660ee7522f67c1f02ec833ac4d2186a0e70f77b8753bd0ca867b9bc8ae23",
+      "eventCount": 16
     },
     {
       "id": "parco",
       "owner": "Parco di Montevecchia e della Valle del Curone",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a8ff3595d06e938f8a531b65b90f11151db665537f111963bc2ce11c132b1a15",
@@ -32,7 +33,7 @@
     {
       "id": "comune",
       "owner": "Comune di Montevecchia",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
       "issues": [
         "Natale in blu.. e altri colori: Luogo non dichiarato nella fonte"
@@ -43,18 +44,16 @@
     {
       "id": "merate",
       "owner": "Comune di Merate",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
-      "issues": [
-        "Il calendario comunale ha ulteriori pagine"
-      ],
-      "sha256": "62adbf8edf23f0d1d9be6573248e7ba903af9b02ff3a2c5e86d2b610dcb89f9d",
-      "eventCount": 20
+      "issues": [],
+      "sha256": "c3b2ad3e6b8c408298598ba548c6e9807c658ddba2baf87a2e9f0c463fd8077b",
+      "eventCount": 17
     },
     {
       "id": "missaglia",
       "owner": "Comune di Missaglia",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
       "issues": [],
       "sha256": "8242c35502d32c31c40edc702dd9ebf002f4076fd6d973940c16b5402ddced3c",
@@ -63,31 +62,31 @@
     {
       "id": "villa-greppi",
       "owner": "Consorzio Brianteo Villa Greppi",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "c51609f53ba7825422b29426de50f6610b932b02418906ac224f9673429b7940",
-      "eventCount": 9
+      "sha256": "179a6616e705061f2174c7cace0e3be24a0dab6a23876dd172c352c071375b3a",
+      "eventCount": 7
     },
     {
       "id": "imbersago",
       "owner": "Pro Loco Imbersago",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "127e383eb76bb162dc60a18c9986f20d2e02a9e6dfdd3d5209bfe16a23119316",
+      "sha256": "feccfeb282bbc879563795e71ba2f7b6fb150497bb074f1f2d312f080c8e2685",
       "eventCount": 4
     },
     {
       "id": "casatenovo",
       "owner": "Auditorium di Casatenovo",
-      "checkedAt": "2026-12-12T21:43:47+01:00",
+      "checkedAt": "2026-12-13T20:55:23+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "b3053dbc5bb043a7c9fa1438c29405ee4590e3e1233bff55a89bb3c509aa2db2",
+      "sha256": "8d4e574bf2829155f7c165e8eee53d11ee9e75287a5dee8cf3299793339f4179",
       "eventCount": 6
     }
   ],
-  "lastPublishedFingerprint": "0e5a03126a38f4ffb713d678564c34a73b9e3d6791ce9ab972e7e585e84303ec",
-  "alertFingerprint": "2467243a1cd236daec28b256bc5f5b534ac427363fb832082472751ea0ab3671"
+  "lastPublishedFingerprint": "d31d170dda75dedc86d0b78058044cec1d49ac012370309eea50217d3ec3134a",
+  "alertFingerprint": "b3213aa025718840dab86e748569db7236e0ef584f521bab6a00efa57ba97dee"
 }
