@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-13T20:55:23+01:00",
+  "checkedAt": "2026-12-14T23:37:22+01:00",
   "sources": [
     {
       "id": "proloco",
       "owner": "ProMontevecchia",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
@@ -13,17 +13,16 @@
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
-        "Festa di Natale di Montevecchia: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Black Vibes: Neo-Soul & R&B con i Nukinda: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Music on the Road: Luogo non dichiarato nella fonte"
       ],
-      "sha256": "1eb8660ee7522f67c1f02ec833ac4d2186a0e70f77b8753bd0ca867b9bc8ae23",
-      "eventCount": 16
+      "sha256": "55c422796e5873865cec030a96813c0fc7002af3aa6a8cce6db1abdd2d978ad4",
+      "eventCount": 15
     },
     {
       "id": "parco",
       "owner": "Parco di Montevecchia e della Valle del Curone",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a8ff3595d06e938f8a531b65b90f11151db665537f111963bc2ce11c132b1a15",
@@ -33,27 +32,27 @@
     {
       "id": "comune",
       "owner": "Comune di Montevecchia",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [
         "Natale in blu.. e altri colori: Luogo non dichiarato nella fonte"
       ],
       "sha256": "a22e7a1ba43a6fadf47028b4f10f1d53846965a38978f86d1836fd43f1deebe1",
-      "eventCount": 4
+      "eventCount": 3
     },
     {
       "id": "merate",
       "owner": "Comune di Merate",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "c3b2ad3e6b8c408298598ba548c6e9807c658ddba2baf87a2e9f0c463fd8077b",
-      "eventCount": 17
+      "sha256": "cc7f3e499f35742abcde7ad0f16dfef0741b1b09430a047bcc45927805ed926d",
+      "eventCount": 16
     },
     {
       "id": "missaglia",
       "owner": "Comune di Missaglia",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [],
       "sha256": "8242c35502d32c31c40edc702dd9ebf002f4076fd6d973940c16b5402ddced3c",
@@ -62,31 +61,31 @@
     {
       "id": "villa-greppi",
       "owner": "Consorzio Brianteo Villa Greppi",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "179a6616e705061f2174c7cace0e3be24a0dab6a23876dd172c352c071375b3a",
-      "eventCount": 7
+      "sha256": "fe52874156fd92885e32e583ce496e8a101439fa3874d24c76b9eab3b4b81c05",
+      "eventCount": 5
     },
     {
       "id": "imbersago",
       "owner": "Pro Loco Imbersago",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "feccfeb282bbc879563795e71ba2f7b6fb150497bb074f1f2d312f080c8e2685",
+      "sha256": "d384fdabd57f0bfeddb4c80a4208d48d016df8d9ccb0923a12b2d0fc26ac28f5",
       "eventCount": 4
     },
     {
       "id": "casatenovo",
       "owner": "Auditorium di Casatenovo",
-      "checkedAt": "2026-12-13T20:55:23+01:00",
+      "checkedAt": "2026-12-14T23:37:22+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "8d4e574bf2829155f7c165e8eee53d11ee9e75287a5dee8cf3299793339f4179",
+      "sha256": "70238c26858164f406f30bf2bd729c8ba82b0d0a311b85acf4d995a2d6b1dfa7",
       "eventCount": 6
     }
   ],
-  "lastPublishedFingerprint": "d31d170dda75dedc86d0b78058044cec1d49ac012370309eea50217d3ec3134a",
-  "alertFingerprint": "b3213aa025718840dab86e748569db7236e0ef584f521bab6a00efa57ba97dee"
+  "lastPublishedFingerprint": "0e67bbcbfda0d2d61f3ae50d534b364a950abed6b8a2b59045856e9f3cf0904c",
+  "alertFingerprint": "79b6d9b9e5ea5ebb6c0c553508cef794d3fe2feea294a1a5f767cdb52902a2f1"
 }
