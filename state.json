@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-16T16:58:00+01:00",
+  "checkedAt": "2026-12-17T12:40:11+01:00",
   "sources": [
     {
       "id": "proloco",
       "owner": "ProMontevecchia",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
@@ -16,13 +16,13 @@
         "Valcurone in musica 2ª Edizione: Black Vibes: Neo-Soul & R&B con i Nukinda: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Music on the Road: Luogo non dichiarato nella fonte"
       ],
-      "sha256": "035ba2ab49ac46771963ccfb71832654b49a63bd9f78f088ea11992d4d26523d",
+      "sha256": "2b9b98722ccf24fc10ff97514555f40faf758114a33a8d8f5af8aa23a7695ed6",
       "eventCount": 14
     },
     {
       "id": "parco",
       "owner": "Parco di Montevecchia e della Valle del Curone",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a8ff3595d06e938f8a531b65b90f11151db665537f111963bc2ce11c132b1a15",
@@ -32,7 +32,7 @@
     {
       "id": "comune",
       "owner": "Comune di Montevecchia",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [
         "Natale in blu.. e altri colori: Luogo non dichiarato nella fonte"
@@ -43,7 +43,7 @@
     {
       "id": "merate",
       "owner": "Comune di Merate",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [],
       "sha256": "4ea69fbf1342aa5303abcc853924aa4332f3128a747451dfa16104dd96c133ac",
@@ -52,40 +52,40 @@
     {
       "id": "missaglia",
       "owner": "Comune di Missaglia",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "8242c35502d32c31c40edc702dd9ebf002f4076fd6d973940c16b5402ddced3c",
-      "eventCount": 0
+      "sha256": "25e652f36acbdd67a187c994c7ba4aa4449d3890e70cd52a6da805b9322955e5",
+      "eventCount": 1
     },
     {
       "id": "villa-greppi",
       "owner": "Consorzio Brianteo Villa Greppi",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "96a55b1e5ddaa8694866181fefb73482a007093cbe97639ecc9da203076afddf",
+      "sha256": "03f525334583834c458307c1788aaa75749f56adf30a6fc31529e708872e8d36",
       "eventCount": 5
     },
     {
       "id": "imbersago",
       "owner": "Pro Loco Imbersago",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "37a99729cd8fd503b5fb2f802350562b9e094ee1bff48a2e78616c4ae492c235",
+      "sha256": "f0142c761c2a655ad36b2ad190f370621bebcdd9df0d9ba34db6538dc240c978",
       "eventCount": 4
     },
     {
       "id": "casatenovo",
       "owner": "Auditorium di Casatenovo",
-      "checkedAt": "2026-12-16T16:58:00+01:00",
+      "checkedAt": "2026-12-17T12:40:11+01:00",
       "ok": true,
       "issues": [],
       "sha256": "2704eecfe4864567789558520c56052240773df734af888fcd25f1204b1603bd",
       "eventCount": 6
     }
   ],
-  "lastPublishedFingerprint": "f16a883e05b7e4baeb7c20c75221a4bce4855eb1271f8dd50e309923e6b18113",
+  "lastPublishedFingerprint": "ceb1f3774611e17120f3b50be8eede463ae3f6dde331f54a0187354052787528",
   "alertFingerprint": "79b6d9b9e5ea5ebb6c0c553508cef794d3fe2feea294a1a5f767cdb52902a2f1"
 }
