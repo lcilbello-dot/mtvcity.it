@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:12:40+01:00",
+  "generatedAt": "2026-12-26T12:40:24+01:00",
   "events": [
     {
       "id": "auto-comune-a8388be5610e3c49ca53",
@@ -2745,7 +2745,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "archive",
       "status": "reviewed",
       "routes": {
@@ -2758,8 +2758,8 @@
         "uid": "20hgd1evb83dm3lckb1g1ba68r@google.com",
         "identity": "20hgd1evb83dm3lckb1g1ba68r@google.com|2026-12-12T20:00:00+00:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -2880,7 +2880,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -2893,9 +2893,9 @@
         "uid": "13qba563hbf2m0hafgqn9r4bfu@google.com",
         "identity": "13qba563hbf2m0hafgqn9r4bfu@google.com|2026-12-13T13:00:00+00:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3016,7 +3016,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "archive",
       "status": "reviewed",
       "routes": {
@@ -3029,8 +3029,8 @@
         "uid": "5vmn17pik6atshak43kmvstpvl@google.com",
         "identity": "5vmn17pik6atshak43kmvstpvl@google.com|2026-12-15T20:30:00+01:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3083,7 +3083,7 @@
       "sources": [
         "AUTO-comune"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3096,9 +3096,9 @@
         "uid": "2064",
         "identity": "2064|1797784200-1797792300",
         "publisherOnly": false,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3151,7 +3151,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "archive",
       "status": "reviewed",
       "routes": {
@@ -3164,8 +3164,8 @@
         "uid": "2l04smdak4gpdekfn25k4ce2qe@google.com",
         "identity": "2l04smdak4gpdekfn25k4ce2qe@google.com|2026-12-20T16:30:00+00:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3218,7 +3218,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3231,9 +3231,9 @@
         "uid": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com",
         "identity": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com|2027-01-08T10:00:00+01:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3286,7 +3286,7 @@
       "sources": [
         "AUTO-comune"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -3299,8 +3299,8 @@
         "uid": "2028",
         "identity": "2028|1800032400-1800037800",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3353,7 +3353,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3366,9 +3366,9 @@
         "uid": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com",
         "identity": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com|2027-02-12T10:00:00+01:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3421,7 +3421,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3434,9 +3434,9 @@
         "uid": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com",
         "identity": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com|2027-03-12T10:00:00+01:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3489,7 +3489,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3502,9 +3502,9 @@
         "uid": "6spjceb1c4p6ab9i69gmcb9k70rj2b9p60s68b9gccs32opj6ksj0or26k@google.com",
         "identity": "6spjceb1c4p6ab9i69gmcb9k70rj2b9p60s68b9gccs32opj6ksj0or26k@google.com|2027-03-20T19:45:00+00:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3557,7 +3557,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3570,9 +3570,9 @@
         "uid": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com",
         "identity": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com|2027-04-09T10:00:00+02:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3625,7 +3625,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3638,9 +3638,9 @@
         "uid": "6pijiopo6com4b9k6cp3ib9k68sj2b9p6go30bb5cor3apj2cks6ae366s@google.com",
         "identity": "6pijiopo6com4b9k6cp3ib9k68sj2b9p6go30bb5cor3apj2cks6ae366s@google.com|2027-04-10T18:45:00+00:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3693,7 +3693,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3706,9 +3706,9 @@
         "uid": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com",
         "identity": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com|2027-05-14T10:00:00+02:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     },
     {
@@ -3761,7 +3761,7 @@
       "sources": [
         "AUTO-proloco"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "draft",
       "status": "pending_automation_review",
       "routes": {
@@ -3774,9 +3774,9 @@
         "uid": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com",
         "identity": "5iud9s0mn4jt31o7d1oc2ke5vs@google.com|2027-06-11T10:00:00+02:00",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
+        "lastSeen": "2026-12-26",
         "issue": "Luogo non dichiarato nella fonte",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       }
     }
   ],
@@ -3786,7 +3786,7 @@
       "owner": "ProMontevecchia",
       "title": "Calendario ufficiale: ProMontevecchia",
       "url": "https://www.promontevecchia.it/index.php/iniziative-eventi/archivioeventi/calendario-eventi-montevecchia-intorni/",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     },
     {
@@ -3794,7 +3794,7 @@
       "owner": "Parco di Montevecchia e della Valle del Curone",
       "title": "Calendario ufficiale: Parco di Montevecchia e della Valle del Curone",
       "url": "https://www.parcocurone.it/iniziative/visitegev.php",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     },
     {
@@ -3802,7 +3802,7 @@
       "owner": "Comune di Montevecchia",
       "title": "Calendario ufficiale: Comune di Montevecchia",
       "url": "https://www.comune.montevecchia.lc.it/Vivere-il-comune/Eventi",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     }
   ],
@@ -4129,7 +4129,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -4142,8 +4142,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html|2026-10-23",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -7189,7 +7189,7 @@
       "sources": [
         "AUTO-villa-greppi"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "archive",
       "status": "reviewed",
       "routes": {
@@ -7202,8 +7202,8 @@
         "uid": "https://www.villagreppi.it/evento/francoblu-e-mare-in-concerto-3-2/",
         "identity": "https://www.villagreppi.it/evento/francoblu-e-mare-in-concerto-3-2/|2026-12-12",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Monticello Brianza"
     },
@@ -7393,7 +7393,7 @@
       "sources": [
         "AUTO-villa-greppi"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "archive",
       "status": "reviewed",
       "routes": {
@@ -7406,8 +7406,8 @@
         "uid": "https://www.villagreppi.it/evento/santa-lucia-per-chi-di-notte-legge-2-2/",
         "identity": "https://www.villagreppi.it/evento/santa-lucia-per-chi-di-notte-legge-2-2/|2026-12-13",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Casatenovo"
     },
@@ -7665,7 +7665,7 @@
       "sources": [
         "AUTO-villa-greppi"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "archive",
       "status": "reviewed",
       "routes": {
@@ -7678,8 +7678,8 @@
         "uid": "https://www.villagreppi.it/evento/da-mozart-a-mascagni-viaggio-tra-le-piu-celebri-arie-dopera/",
         "identity": "https://www.villagreppi.it/evento/da-mozart-a-mascagni-viaggio-tra-le-piu-celebri-arie-dopera/|2026-12-18",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Casatenovo"
     },
@@ -8005,7 +8005,7 @@
       "sources": [
         "AUTO-villa-greppi"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8018,8 +8018,8 @@
         "uid": "https://www.villagreppi.it/evento/buon-natale-e-felice-anno-nuovo/",
         "identity": "https://www.villagreppi.it/evento/buon-natale-e-felice-anno-nuovo/|2026-12-24",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Monticello Brianza"
     },
@@ -8073,7 +8073,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8086,8 +8086,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_563.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_563.html|2026-12-27",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8141,7 +8141,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8154,8 +8154,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_563.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_563.html|2027-01-05",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8209,7 +8209,7 @@
       "sources": [
         "AUTO-missaglia"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8222,8 +8222,8 @@
         "uid": "https://www.comune.missaglia.lc.it/vivere_il_comune/eventi/evento_94.html",
         "identity": "https://www.comune.missaglia.lc.it/vivere_il_comune/eventi/evento_94.html|2027-01-06",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Missaglia"
     },
@@ -8277,7 +8277,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8290,8 +8290,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_563.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_563.html|2027-01-10",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8345,7 +8345,7 @@
       "sources": [
         "AUTO-casatenovo"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8358,8 +8358,8 @@
         "uid": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/GinGame.htm",
         "identity": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/GinGame.htm|2027-01-13",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Casatenovo"
     },
@@ -8413,7 +8413,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8426,8 +8426,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html|2027-01-15",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8481,7 +8481,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8494,8 +8494,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html|2027-01-29",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8549,7 +8549,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8562,8 +8562,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html|2027-02-12",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8617,7 +8617,7 @@
       "sources": [
         "AUTO-imbersago"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8630,8 +8630,8 @@
         "uid": "https://prolocoimbersago.it/il-mercatino-dellantico/",
         "identity": "https://prolocoimbersago.it/il-mercatino-dellantico/|2027-02-21",
         "publisherOnly": true,
-        "lastSeen": "2026-12-24",
-        "lastSeenAt": "2026-12-24T13:26:54+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Imbersago"
     },
@@ -8685,7 +8685,7 @@
       "sources": [
         "AUTO-casatenovo"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8698,8 +8698,8 @@
         "uid": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/ministro.htm",
         "identity": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/ministro.htm|2027-02-24",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Casatenovo"
     },
@@ -8753,7 +8753,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8766,8 +8766,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html|2027-02-26",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8821,7 +8821,7 @@
       "sources": [
         "AUTO-merate"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8834,8 +8834,8 @@
         "uid": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html",
         "identity": "https://www.comune.merate.lc.it/vivere_il_comune/eventi/evento_519.html|2027-03-12",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Merate"
     },
@@ -8889,7 +8889,7 @@
       "sources": [
         "AUTO-imbersago"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8902,8 +8902,8 @@
         "uid": "https://prolocoimbersago.it/il-mercatino-dellantico/",
         "identity": "https://prolocoimbersago.it/il-mercatino-dellantico/|2027-03-21",
         "publisherOnly": true,
-        "lastSeen": "2026-12-24",
-        "lastSeenAt": "2026-12-24T13:26:54+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Imbersago"
     },
@@ -8957,7 +8957,7 @@
       "sources": [
         "AUTO-imbersago"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -8970,8 +8970,8 @@
         "uid": "https://prolocoimbersago.it/il-mercatino-dellantico/",
         "identity": "https://prolocoimbersago.it/il-mercatino-dellantico/|2027-04-18",
         "publisherOnly": true,
-        "lastSeen": "2026-12-24",
-        "lastSeenAt": "2026-12-24T13:26:54+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Imbersago"
     },
@@ -9025,7 +9025,7 @@
       "sources": [
         "AUTO-casatenovo"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -9038,8 +9038,8 @@
         "uid": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/gufo.htm",
         "identity": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/gufo.htm|2027-04-22",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Casatenovo"
     },
@@ -9093,7 +9093,7 @@
       "sources": [
         "AUTO-imbersago"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -9106,8 +9106,8 @@
         "uid": "https://prolocoimbersago.it/il-mercatino-dellantico/",
         "identity": "https://prolocoimbersago.it/il-mercatino-dellantico/|2027-05-16",
         "publisherOnly": true,
-        "lastSeen": "2026-12-24",
-        "lastSeenAt": "2026-12-24T13:26:54+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Imbersago"
     },
@@ -9161,7 +9161,7 @@
       "sources": [
         "AUTO-casatenovo"
       ],
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -9174,8 +9174,8 @@
         "uid": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/prenom.htm",
         "identity": "https://www.auditoriumcasatenovo.com/eventi-2026-2027/prenom.htm|2027-05-19",
         "publisherOnly": true,
-        "lastSeen": "2026-12-25",
-        "lastSeenAt": "2026-12-25T13:12:40+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Casatenovo"
     },
@@ -9229,7 +9229,7 @@
       "sources": [
         "AUTO-imbersago"
       ],
-      "verified": "2026-12-24",
+      "verified": "2026-12-26",
       "publication": "published",
       "status": "reviewed",
       "routes": {
@@ -9242,8 +9242,8 @@
         "uid": "https://prolocoimbersago.it/il-mercatino-dellantico/",
         "identity": "https://prolocoimbersago.it/il-mercatino-dellantico/|2027-06-20",
         "publisherOnly": true,
-        "lastSeen": "2026-12-24",
-        "lastSeenAt": "2026-12-24T13:26:54+01:00"
+        "lastSeen": "2026-12-26",
+        "lastSeenAt": "2026-12-26T12:40:24+01:00"
       },
       "municipality": "Imbersago"
     }
@@ -9254,7 +9254,7 @@
       "owner": "Comune di Merate",
       "title": "Calendario ufficiale: Comune di Merate",
       "url": "https://www.comune.merate.lc.it/EG0/EGSCHTST38.HBL?MESSA=PUBBLICA&en=eg402",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     },
     {
@@ -9262,7 +9262,7 @@
       "owner": "Comune di Missaglia",
       "title": "Calendario ufficiale: Comune di Missaglia",
       "url": "https://www.comune.missaglia.lc.it/EG0/EGSCHTST38.HBL?MESSA=PUBBLICA&en=eg402",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     },
     {
@@ -9270,7 +9270,7 @@
       "owner": "Consorzio Brianteo Villa Greppi",
       "title": "Calendario ufficiale: Consorzio Brianteo Villa Greppi",
       "url": "https://www.villagreppi.it/eventi/",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     },
     {
@@ -9278,7 +9278,7 @@
       "owner": "Pro Loco Imbersago",
       "title": "Calendario ufficiale: Pro Loco Imbersago",
       "url": "https://prolocoimbersago.it/il-mercatino-dellantico/",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     },
     {
@@ -9286,7 +9286,7 @@
       "owner": "Auditorium di Casatenovo",
       "title": "Calendario ufficiale: Auditorium di Casatenovo",
       "url": "https://www.auditoriumcasatenovo.com/",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "note": "Importazione automatica di dati espliciti. Nessuna fotografia o descrizione editoriale copiata."
     }
   ],
@@ -9294,7 +9294,7 @@
     {
       "id": "proloco",
       "owner": "ProMontevecchia",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
+      "checkedAt": "2026-12-26T12:40:24+01:00",
       "ok": true,
       "issues": [
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
@@ -9306,13 +9306,13 @@
         "Valcurone in musica 2ª Edizione: Black Vibes: Neo-Soul & R&B con i Nukinda: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Music on the Road: Luogo non dichiarato nella fonte"
       ],
-      "sha256": "96508db57d955967839881201b8b016744d9a34705051c7295abe69c3ca5778e",
-      "eventCount": 13
+      "sha256": "ce9d76113a4f051642ca17c8847811f7bb7d10d2730f94752f5c6d87a1e13a55",
+      "eventCount": 12
     },
     {
       "id": "parco",
       "owner": "Parco di Montevecchia e della Valle del Curone",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
+      "checkedAt": "2026-12-26T12:40:24+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a8ff3595d06e938f8a531b65b90f11151db665537f111963bc2ce11c132b1a15",
@@ -9322,7 +9322,7 @@
     {
       "id": "comune",
       "owner": "Comune di Montevecchia",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
+      "checkedAt": "2026-12-26T12:40:24+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a22e7a1ba43a6fadf47028b4f10f1d53846965a38978f86d1836fd43f1deebe1",
@@ -9331,7 +9331,7 @@
     {
       "id": "merate",
       "owner": "Comune di Merate",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
+      "checkedAt": "2026-12-26T12:40:24+01:00",
       "ok": true,
       "issues": [],
       "sha256": "7640d3fd035b920837be302412884973c525cbd3118241ec894dffa7034994d3",
@@ -9340,7 +9340,7 @@
     {
       "id": "missaglia",
       "owner": "Comune di Missaglia",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
+      "checkedAt": "2026-12-26T12:40:24+01:00",
       "ok": true,
       "issues": [],
       "sha256": "25e652f36acbdd67a187c994c7ba4aa4449d3890e70cd52a6da805b9322955e5",
@@ -9349,25 +9349,25 @@
     {
       "id": "villa-greppi",
       "owner": "Consorzio Brianteo Villa Greppi",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
+      "checkedAt": "2026-12-26T12:40:24+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "084c263cfdb714d8f8e871a0e02bfa07a20138999ef05ba0e45ff9e6c566824e",
+      "sha256": "8ff32cc884b2ebc60d05c25b396a95e29b34e7207836ee58ec7329fdd483aa99",
       "eventCount": 5
     },
     {
       "id": "imbersago",
       "owner": "Pro Loco Imbersago",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
-      "ok": false,
-      "issues": [
-        "RemoteDisconnected: Remote end closed connection without response"
-      ]
+      "checkedAt": "2026-12-26T12:40:24+01:00",
+      "ok": true,
+      "issues": [],
+      "sha256": "765985d98d8ababd248a4806e5d02bb6a4a46f0f703ca52a8fe3f17beb18c330",
+      "eventCount": 5
     },
     {
       "id": "casatenovo",
       "owner": "Auditorium di Casatenovo",
-      "checkedAt": "2026-12-25T13:12:40+01:00",
+      "checkedAt": "2026-12-26T12:40:24+01:00",
       "ok": true,
       "issues": [],
       "sha256": "5d906028cc856d9fb396472d990a7c395d94525953bf6aa815c036e87613b346",
