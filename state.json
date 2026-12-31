@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-30T13:50:28+01:00",
+  "checkedAt": "2026-12-31T14:05:32+01:00",
   "sources": [
     {
       "id": "proloco",
       "owner": "ProMontevecchia",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
+      "checkedAt": "2026-12-31T14:05:32+01:00",
       "ok": true,
       "issues": [
         "ENGLISH BOOK: Luogo non dichiarato nella fonte",
@@ -16,13 +16,13 @@
         "Valcurone in musica 2ª Edizione: Black Vibes: Neo-Soul & R&B con i Nukinda: Luogo non dichiarato nella fonte",
         "Valcurone in musica 2ª Edizione: Music on the Road: Luogo non dichiarato nella fonte"
       ],
-      "sha256": "3159de53030a43a74dbcb1fad665a45ec63eebd06b47d962795626254e1ff7c7",
+      "sha256": "b0002dc7ac7fcb95b457a6cdd8ce5dd5bccc7b93c63739e4f8fe01ed72db4a78",
       "eventCount": 9
     },
     {
       "id": "parco",
       "owner": "Parco di Montevecchia e della Valle del Curone",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
+      "checkedAt": "2026-12-31T14:05:32+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a8ff3595d06e938f8a531b65b90f11151db665537f111963bc2ce11c132b1a15",
@@ -32,7 +32,7 @@
     {
       "id": "comune",
       "owner": "Comune di Montevecchia",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
+      "checkedAt": "2026-12-31T14:05:32+01:00",
       "ok": true,
       "issues": [],
       "sha256": "a22e7a1ba43a6fadf47028b4f10f1d53846965a38978f86d1836fd43f1deebe1",
@@ -41,7 +41,7 @@
     {
       "id": "merate",
       "owner": "Comune di Merate",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
+      "checkedAt": "2026-12-31T14:05:32+01:00",
       "ok": true,
       "issues": [],
       "sha256": "5be4be5716493fc9ee1608be1fd0c1009518aef62a7f3749a37118534b43dcc3",
@@ -50,7 +50,7 @@
     {
       "id": "missaglia",
       "owner": "Comune di Missaglia",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
+      "checkedAt": "2026-12-31T14:05:32+01:00",
       "ok": true,
       "issues": [],
       "sha256": "25e652f36acbdd67a187c994c7ba4aa4449d3890e70cd52a6da805b9322955e5",
@@ -59,31 +59,31 @@
     {
       "id": "villa-greppi",
       "owner": "Consorzio Brianteo Villa Greppi",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
+      "checkedAt": "2026-12-31T14:05:32+01:00",
       "ok": true,
       "issues": [],
-      "sha256": "d17d3c9f3f0631727a9e03c878cc9e900786cca3d6a799e5b09d6f4d816a89f1",
+      "sha256": "f2632c4a70377beb8aff17374527c141689e3006f9ad09c6e0203fdbea585568",
       "eventCount": 4
     },
     {
       "id": "imbersago",
       "owner": "Pro Loco Imbersago",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
-      "ok": false,
-      "issues": [
-        "RemoteDisconnected: Remote end closed connection without response"
-      ]
+      "checkedAt": "2026-12-31T14:05:32+01:00",
+      "ok": true,
+      "issues": [],
+      "sha256": "6b6f519541feff3d1b83d4e401d6c6a24d3b23e8259312b11f70f461de3ba9e1",
+      "eventCount": 5
     },
     {
       "id": "casatenovo",
       "owner": "Auditorium di Casatenovo",
-      "checkedAt": "2026-12-30T13:50:28+01:00",
+      "checkedAt": "2026-12-31T14:05:32+01:00",
       "ok": true,
       "issues": [],
       "sha256": "201f38497e2deace1868a0bebff968daca61df2b7e6e15d9e01e28f6d22ef2ba",
       "eventCount": 4
     }
   ],
-  "lastPublishedFingerprint": "16d4edc55054a250b259e1af1ddc9628027bb46b9e2238821848ed00220bf7fe",
-  "alertFingerprint": "c4493afc2cd44115050d275fc0578b90425c696d8a3721b8a4055b696cdc8eab"
+  "lastPublishedFingerprint": "850d4ea0476060bcb4a9eddc1f8e8422ebeb0b898f5db88cf3a45a2bdb43eeb6",
+  "alertFingerprint": "dda21f30ceaaff0822032127c4896a6fe364b41c1c27e706dcfdba63599920dc"
 }
